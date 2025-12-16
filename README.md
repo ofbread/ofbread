@@ -1,4 +1,4 @@
-# Ofbread - Portfolio
+# Hi 👋 This is Tong from McGill
 
 ## About Me
 
