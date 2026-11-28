@@ -11,7 +11,7 @@ I'm currently pursuing a **Bachelor of Computer Science with a Minor in Statisti
 
 - **Software Development**: Developing scalable and efficient applications
 
-Come check out my [portfolio](https://portfolio-ofbreads-projects.vercel.app/)!  :)
+Come check out my [website](https://ofbread.github.io)!  :)
 
 ## 🛠️ Tech Stack
 
